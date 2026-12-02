@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kind": "api",
+  "setup": [],
+  "start": ["python3", "-B", "placard_demo.py", "serve", "--workdir", ".pointwise-rehearsal", "--host", "${POINTWISE_HOST}", "--port", "${POINTWISE_PORT}", "--seed"],
+  "readiness_path": "/health",
+  "verify": ["python3", "-B", "placard_demo.py", "verify"],
+  "demo": ["python3", "-B", "placard_demo.py", "fixture"]
+}

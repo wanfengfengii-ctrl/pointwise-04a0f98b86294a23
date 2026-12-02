@@ -1,0 +1,13 @@
+{
+  "scene": {"scene_id": "creek-tour", "left": "west", "right": "east"},
+  "cues": {
+    "left": [
+      {"position": 2, "text": "乙", "asset_id": "crystal"},
+      {"position": 0, "text": "甲", "asset_id": "fern"}
+    ],
+    "right": [
+      {"position": 1, "text": "第二幅图", "asset_id": "fern"},
+      {"position": 0, "text": "第一幅图", "asset_id": "crystal"}
+    ]
+  }
+}
